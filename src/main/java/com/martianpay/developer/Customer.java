@@ -85,6 +85,12 @@ public class Customer {
     @SerializedName("phone")
     private String phone;
 
+    /**
+     * MerchantUUID is the merchant-provided UUID for this customer (when using uuid as idp_key)
+     */
+    @SerializedName("merchant_uuid")
+    private String merchantUuid;
+
     public Customer() {
     }
 
@@ -195,5 +201,13 @@ public class Customer {
 
     public void setPhone(String phone) {
         this.phone = phone;
+    }
+
+    public String getMerchantUuid() {
+        return merchantUuid;
+    }
+
+    public void setMerchantUuid(String merchantUuid) {
+        this.merchantUuid = merchantUuid;
     }
 }

@@ -22,7 +22,7 @@ public class EphemeralTokenRequest {
      * IDPKey is the identity provider type - determines how to identify the customer.
      * Valid values: "email", "phone", "uuid"
      * Example: "email" means the customer is identified by their email address
-     * Optional: If not provided, creates an anonymous ephemeral token (only order_id based)
+     * Required
      */
     @SerializedName("idp_key")
     private String idpKey;
@@ -31,8 +31,8 @@ public class EphemeralTokenRequest {
      * IDPSubject is the unique identifier under the specified IDP.
      * When idp_key="email", this should be the email address (e.g., "user@example.com")
      * When idp_key="phone", this should be the phone number (e.g., "+1234567890")
-     * When idp_key="uuid", this should be a UUID
-     * Optional: If not provided along with idp_key, creates an anonymous ephemeral token
+     * When idp_key="uuid", this can be any merchant-defined identifier
+     * Required
      */
     @SerializedName("idp_subject")
     private String idpSubject;
@@ -41,7 +41,7 @@ public class EphemeralTokenRequest {
      * Provider identifies the channel or platform initiating the request.
      * Examples: "instagram", "whatsapp", "wechat", "telegram"
      * Used for tracking and channel-specific business logic.
-     * Optional: If not provided, creates an anonymous ephemeral token
+     * Optional
      */
     @SerializedName("provider")
     private String provider;
