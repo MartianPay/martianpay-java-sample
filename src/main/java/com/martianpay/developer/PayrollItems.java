@@ -70,6 +70,9 @@ public class PayrollItems {
     @SerializedName("updated_at")
     private Long updatedAt;
 
+    @SerializedName("fail_reason")
+    private String failReason;
+
     public PayrollItems() {
     }
 
@@ -243,5 +246,13 @@ public class PayrollItems {
 
     public void setUpdatedAt(Long updatedAt) {
         this.updatedAt = updatedAt;
+    }
+
+    public String getFailReason() {
+        return failReason;
+    }
+
+    public void setFailReason(String failReason) {
+        this.failReason = failReason;
     }
 }
