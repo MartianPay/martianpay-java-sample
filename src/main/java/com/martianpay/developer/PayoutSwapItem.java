@@ -45,6 +45,12 @@ public class PayoutSwapItem {
     @SerializedName("to_asset_id")
     private String toAssetId;
 
+    @SerializedName("to_address")
+    private String toAddress;
+
+    @SerializedName("tx_fee")
+    private String txFee;
+
     @SerializedName("expected_to_amount")
     private String expectedToAmount;
 
@@ -176,6 +182,22 @@ public class PayoutSwapItem {
 
     public void setToAssetId(String toAssetId) {
         this.toAssetId = toAssetId;
+    }
+
+    public String getToAddress() {
+        return toAddress;
+    }
+
+    public void setToAddress(String toAddress) {
+        this.toAddress = toAddress;
+    }
+
+    public String getTxFee() {
+        return txFee;
+    }
+
+    public void setTxFee(String txFee) {
+        this.txFee = txFee;
     }
 
     public String getExpectedToAmount() {
