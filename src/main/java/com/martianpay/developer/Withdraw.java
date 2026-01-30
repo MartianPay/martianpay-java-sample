@@ -28,12 +28,6 @@ public class Withdraw {
     @SerializedName("network_fee")
     private BigDecimal networkFee;
 
-    @SerializedName("estimated_receive_amount")
-    private BigDecimal estimatedReceiveAmount;
-
-    @SerializedName("estimated_receive_amount_min")
-    private BigDecimal estimatedReceiveAmountMin;
-
     @SerializedName("status")
     private String status;
 
@@ -126,22 +120,6 @@ public class Withdraw {
 
     public void setNetworkFee(BigDecimal networkFee) {
         this.networkFee = networkFee;
-    }
-
-    public BigDecimal getEstimatedReceiveAmount() {
-        return estimatedReceiveAmount;
-    }
-
-    public void setEstimatedReceiveAmount(BigDecimal estimatedReceiveAmount) {
-        this.estimatedReceiveAmount = estimatedReceiveAmount;
-    }
-
-    public BigDecimal getEstimatedReceiveAmountMin() {
-        return estimatedReceiveAmountMin;
-    }
-
-    public void setEstimatedReceiveAmountMin(BigDecimal estimatedReceiveAmountMin) {
-        this.estimatedReceiveAmountMin = estimatedReceiveAmountMin;
     }
 
     public String getStatus() {
