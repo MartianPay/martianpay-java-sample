@@ -69,6 +69,23 @@ The examples demonstrate the **API-only integration approach** to show all SDK m
 
 📁 **See [examples/README.md](examples/README.md) for full details**
 
+## Environment Configuration
+
+The SDK supports both production and development environments:
+
+| Environment | Base URL |
+|-------------|----------|
+| Production (default) | `https://api.martianpay.com` |
+| Development | `https://dev.martianpay.com` |
+
+```java
+// Production environment (default)
+MartianPayClient client = new MartianPayClient(apiKey);
+
+// Development environment
+MartianPayClient devClient = new MartianPayClient(apiKey, "https://dev.martianpay.com");
+```
+
 ## Quick Start
 
 Here's a simple example of using the SDK to list customers:
