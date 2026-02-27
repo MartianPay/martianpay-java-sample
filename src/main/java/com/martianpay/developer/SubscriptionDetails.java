@@ -22,6 +22,9 @@ public class SubscriptionDetails {
     @SerializedName("variant_id")
     private String variantId;
 
+    @SerializedName("quantity")
+    private Integer quantity;
+
     @SerializedName("status")
     private String status;
 
@@ -234,6 +237,14 @@ public class SubscriptionDetails {
 
     public void setVariantId(String variantId) {
         this.variantId = variantId;
+    }
+
+    public Integer getQuantity() {
+        return quantity;
+    }
+
+    public void setQuantity(Integer quantity) {
+        this.quantity = quantity;
     }
 
     public String getStatus() {

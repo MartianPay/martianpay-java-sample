@@ -16,6 +16,9 @@ public class SubscriptionPendingUpdate {
     @SerializedName("target_variant_id")
     private String targetVariantId;
 
+    @SerializedName("target_quantity")
+    private Integer targetQuantity;
+
     @SerializedName("target_variant_title")
     private String targetVariantTitle;
 
@@ -74,6 +77,14 @@ public class SubscriptionPendingUpdate {
 
     public void setTargetVariantId(String targetVariantId) {
         this.targetVariantId = targetVariantId;
+    }
+
+    public Integer getTargetQuantity() {
+        return targetQuantity;
+    }
+
+    public void setTargetQuantity(Integer targetQuantity) {
+        this.targetQuantity = targetQuantity;
     }
 
     public String getTargetVariantTitle() {
