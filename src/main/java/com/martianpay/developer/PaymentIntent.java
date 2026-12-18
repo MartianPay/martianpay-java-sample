@@ -35,6 +35,9 @@ public class PaymentIntent {
     public static final String PAYMENT_METHOD_TYPE_TRON = "tron";
     public static final String PAYMENT_METHOD_TYPE_WALLET_CONNECT = "wallet_connect";
     public static final String PAYMENT_METHOD_TYPE_CARDS = "cards";
+    public static final String PAYMENT_METHOD_TYPE_WECHAT_PAY = "wechat_pay";
+    public static final String PAYMENT_METHOD_TYPE_ALIPAY = "alipay";
+    public static final String PAYMENT_METHOD_TYPE_GIFPAY = "gifpay";
     public static final String PAYMENT_METHOD_TYPE_OTHERS = "others";
 
     public static final String CANCELLATION_REASON_ABANDONED = "abandoned";

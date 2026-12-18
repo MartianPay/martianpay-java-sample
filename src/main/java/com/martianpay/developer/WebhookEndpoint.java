@@ -88,7 +88,7 @@ public class WebhookEndpoint {
     private String secret;
 
     /**
-     * Status of the webhook endpoint ("enabled" or "disabled").
+     * Status of the webhook endpoint ("active" or "inactive").
      */
     @SerializedName("status")
     private String status;

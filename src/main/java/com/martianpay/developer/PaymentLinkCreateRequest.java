@@ -38,6 +38,14 @@ public class PaymentLinkCreateRequest {
     @SerializedName("variant_config")
     private Map<String, Object> variantConfig;
 
+    /** Whether buyers can change quantity on checkout. Defaults to true when omitted. */
+    @SerializedName("quantity_editable")
+    private Boolean quantityEditable;
+
+    /** Allowed payment methods. Omit or use an empty list to allow all methods. */
+    @SerializedName("allowed_payment_methods")
+    private List<String> allowedPaymentMethods;
+
     // Getters and Setters
     public String getProductID() { return productID; }
     public void setProductID(String productID) { this.productID = productID; }
@@ -53,6 +61,12 @@ public class PaymentLinkCreateRequest {
 
     public Map<String, Object> getVariantConfig() { return variantConfig; }
     public void setVariantConfig(Map<String, Object> variantConfig) { this.variantConfig = variantConfig; }
+
+    public Boolean getQuantityEditable() { return quantityEditable; }
+    public void setQuantityEditable(Boolean quantityEditable) { this.quantityEditable = quantityEditable; }
+
+    public List<String> getAllowedPaymentMethods() { return allowedPaymentMethods; }
+    public void setAllowedPaymentMethods(List<String> allowedPaymentMethods) { this.allowedPaymentMethods = allowedPaymentMethods; }
 }
 
 /**

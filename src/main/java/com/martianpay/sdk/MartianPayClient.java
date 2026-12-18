@@ -435,6 +435,10 @@ public class MartianPayClient {
         return new PaymentLinkService(this.apiKey, this.baseUrl);
     }
 
+    public WebhookEndpointService getWebhookEndpointService() {
+        return new WebhookEndpointService(this.apiKey, this.baseUrl);
+    }
+
     public PayoutService getPayoutService() {
         return new PayoutService(this.apiKey, this.baseUrl);
     }

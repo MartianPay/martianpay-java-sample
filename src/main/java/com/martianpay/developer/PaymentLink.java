@@ -180,6 +180,14 @@ public class PaymentLink {
     @SerializedName("total_price")
     private AssetAmount totalPrice;
 
+    /** Whether buyers can change quantity on checkout. */
+    @SerializedName("quantity_editable")
+    private Boolean quantityEditable;
+
+    /** Payment methods allowed on checkout. An empty list means all methods. */
+    @SerializedName("allowed_payment_methods")
+    private List<String> allowedPaymentMethods;
+
     /**
      * Indicates if the payment link is currently active and accepting orders.
      *
@@ -280,6 +288,12 @@ public class PaymentLink {
 
     public AssetAmount getTotalPrice() { return totalPrice; }
     public void setTotalPrice(AssetAmount totalPrice) { this.totalPrice = totalPrice; }
+
+    public Boolean getQuantityEditable() { return quantityEditable; }
+    public void setQuantityEditable(Boolean quantityEditable) { this.quantityEditable = quantityEditable; }
+
+    public List<String> getAllowedPaymentMethods() { return allowedPaymentMethods; }
+    public void setAllowedPaymentMethods(List<String> allowedPaymentMethods) { this.allowedPaymentMethods = allowedPaymentMethods; }
 
     public Boolean getActive() { return active; }
     public void setActive(Boolean active) { this.active = active; }
