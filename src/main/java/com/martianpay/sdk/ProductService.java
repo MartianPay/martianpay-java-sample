@@ -6,6 +6,8 @@ import com.martianpay.developer.ProductGetRequest;
 import com.martianpay.developer.ProductListRequest;
 import com.martianpay.developer.ProductListResp;
 import com.martianpay.developer.ProductUpdateRequest;
+import com.martianpay.developer.ProductVariantPlanPrice;
+import com.martianpay.developer.ProductVariantPlanPriceUpsertRequest;
 
 import java.io.IOException;
 
@@ -81,6 +83,22 @@ public class ProductService extends MartianPayClient {
         return sendRequest("POST", path, params, Product.class);
     }
 
+    /** Retrieves the recurring price override for a product variant and selling plan. */
+    public ProductVariantPlanPrice getProductVariantPlanPrice(String productId, String variantId, String sellingPlanId) throws IOException {
+        String path = productVariantPlanPricePath(productId, variantId, sellingPlanId);
+        return sendRequest("GET", path, null, ProductVariantPlanPrice.class);
+    }
+
+    /** Creates or updates the recurring price override for a product variant and selling plan. */
+    public ProductVariantPlanPrice upsertProductVariantPlanPrice(
+            String productId,
+            String variantId,
+            String sellingPlanId,
+            ProductVariantPlanPriceUpsertRequest params) throws IOException {
+        String path = productVariantPlanPricePath(productId, variantId, sellingPlanId);
+        return sendRequest("POST", path, params, ProductVariantPlanPrice.class);
+    }
+
     /**
      * Deletes inactive product
      *
@@ -90,5 +108,9 @@ public class ProductService extends MartianPayClient {
     public void deleteProduct(String productID) throws IOException {
         String path = String.format("/v1/products/%s", productID);
         sendRequest("DELETE", path, null, Void.class);
+    }
+
+    private String productVariantPlanPricePath(String productId, String variantId, String sellingPlanId) {
+        return String.format("/v1/products/%s/variants/%s/selling_plans/%s/price", productId, variantId, sellingPlanId);
     }
 }
